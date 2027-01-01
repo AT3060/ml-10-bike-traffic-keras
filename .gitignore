@@ -1,0 +1,11 @@
+# The original files are downloaded by the code. Only the small table is in Git.
+data/raw/
+# TensorBoard logs and hyperparameter trials
+logs/
+
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.ipynb_checkpoints/

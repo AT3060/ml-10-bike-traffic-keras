@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bikes"
+version = "0.1.0"
+description = "Predict hourly bicycle traffic in Münster with neural networks (Keras)"
+# TensorFlow 2.22 has no version for Python 3.15
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    # TensorFlow 2.22.1 cannot be imported together with NumPy 2.6
+    "numpy<2.6",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "tensorflow==2.22.1",
+    "tensorboard",
+    "holidays",
+    "matplotlib",
+    "requests",
+    "tzdata",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "jupyter", "pre-commit"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+extend-exclude = ["*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
