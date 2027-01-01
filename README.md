@@ -8,7 +8,7 @@ How many bicycles pass per hour, given the time, the place and the weather? I tr
 
 ## Results for the test year 2026
 
-Training: 2022 to 2024. Decisions: 2025. The year 2026 was used only once.
+Training: 2022 to 2024. Decisions: 2025. No model or setting was chosen with 2026.
 
 | Model | Mean error (bicycles per hour) |
 |---|---|
