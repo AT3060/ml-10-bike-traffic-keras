@@ -1,0 +1,18 @@
+part,result,value
+Classification 2026,"accuracy, always workday",0.696
+Classification 2026,"accuracy, logistic regression",0.97
+Classification 2026,"accuracy, network",0.976
+Test 2026,"MAE, single tuned network (mean of 3)",46.847
+Test 2026,"MAE, linear model",71.918
+Test 2026,"MAE, average per site, weekday, hour",63.466
+Test 2026,"MAE, simple network",47.539
+Test 2026,"MAE, gradient boosting",45.462
+Test 2026,"MAE, team of 3 networks",45.779
+Test 2026,"error in % of all bicycles, team of 3 networks",16.75
+Validation 2025,"MAE, linear model",70.08
+Validation 2025,"MAE, average per site, weekday, hour",59.275
+Validation 2025,"MAE, gradient boosting",42.234
+Validation 2025,"MAE, simple network",42.9
+Validation 2025,"MAE, wide & deep network",43.244
+Validation 2025,"MAE, tuned network (mean of 3 seeds)",44.32
+Validation 2025,"MAE, team of 3 networks",43.176
